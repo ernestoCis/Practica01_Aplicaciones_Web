@@ -1,0 +1,42 @@
+h1,h2{
+    font-family: sans-serif;
+    text-align: center;
+}
+img{
+    border-radius: 1rem;
+}
+
+h1{
+    color: #ff0000;
+}
+
+h2{
+    color: #e5ff25;
+}
+
+main + input{
+    border-color: red;
+    border-width: 3px;
+}
+
+.hour-schedule{
+    background: red;
+    color: white;
+    font-weight: bold;
+    font-family: sans-serif;
+    border-color: #671e1e;
+    border-width: 0.12rem;
+}
+
+table, td{
+    border-width: 3px;
+    border-color: black;
+    border-style: solid;
+}
+
+#schedule th{
+    background: red;
+    font-family: sans-serif;
+    padding: 5px 15px;
+    color: white;
+}
